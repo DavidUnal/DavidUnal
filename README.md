@@ -1,6 +1,6 @@
-# ¡Hola! Soy David Espinosa 👋
+# ¡Hola! Soy David Espinosa 
 
-### 🚀 Ingeniero Administrativo en formación | Tech-Driven Business Solutions
+###  Ingeniero Administrativo en formación | Tech-Driven Business Solutions
 Me especializo en cerrar la brecha entre la gestión administrativa y la eficiencia tecnológica. Transformo datos y procesos manuales en herramientas automáticas que impulsan la rentabilidad.
 
 - 🛠️ **Enfoque:** Optimización de procesos, Automatización (Python/Macros) y Análisis de Datos (BI).
@@ -21,8 +21,12 @@ Me especializo en cerrar la brecha entre la gestión administrativa y la eficien
 1. **[App Control de Producción](https://github.com/DavidUnal/app-control-produccion-impresoras):** Sistema Full-Stack (FastAPI + Desktop) para gestión de inventarios.
 2. **[Cotizador Automatizado Pro]:** Automatización de propuestas comerciales mediante Google Apps Script y Macros.
 
+###  Spreadsheet Automation & RPA
+Transformo hojas de cálculo estáticas en aplicaciones dinámicas.
+- **Caso de Éxito:** Desarrollo de un cotizador automático que integra Google Sheets con Gmail y Drive, logrando la emisión de ofertas comerciales en menos de 10 segundos.
+- **Stack:** Google Apps Script (JavaScript), VBA, Macros Avanzadas, Power Query.
 ---
 
 ### 📫 Contacto
-- [LinkedIn](TU_LINK_AQUI) 
+- [LinkedIn]:_ https://www.linkedin.com/in/david-felipe-espinosa-goez-21b5843b6/
 - 📧 despinosago@unal.edu.co
